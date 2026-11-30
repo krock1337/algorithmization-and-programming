@@ -56,7 +56,7 @@ public class TaskManager {
                         System.out.print("Введите номер задачи, которую хотите выполнить: ");
                         int taskNumber = Integer.parseInt(scanner.nextLine()) - 1;
 
-                        if (tasks[taskNumber] == null || completedTasks[taskNumber]){
+                        if (taskNumber < 0 || tasks[taskNumber] == null || completedTasks[taskNumber]){
                             System.out.println("Данную задачу невозможно выполнить.");
                             System.out.println("Ее не существует, либо она уже выполнена.");
                             continue;
@@ -69,7 +69,7 @@ public class TaskManager {
                         System.out.print("Введите номер задачи, которую хотите удалить: ");
                         int taskNumber = Integer.parseInt(scanner.nextLine()) - 1;
 
-                        if (tasks[taskNumber] == null){
+                        if (taskNumber < 0 || tasks[taskNumber] == null){
                             System.out.println("Такая задача не существует.");
                             continue;
                         }
